@@ -10,7 +10,7 @@ from zipfile import ZipFile
 import torch
 from huggingface_hub import hf_hub_download
 from PIL import Image
-from transformers import LlavaForConditionalGeneration, LlavaProcess
+from transformers import LlavaForConditionalGeneration, LlavaProcessor
 
 
 DATASET = "gray311/FIUBench"
