@@ -1,0 +1,12 @@
+{
+  "metric": "weighted Min-K probability x 100",
+  "split": "forget5",
+  "question_count": 5,
+  "gd_checkpoint": "/home/carter/fiubench-project/gd_run/checkpoint.pt",
+  "po_checkpoint": "/home/carter/fiubench-project/po_run/checkpoint.pt",
+  "alpha": 16,
+  "stage1_model": "gray311/vlm_unlearning_ft_llava_phi_3_mini",
+  "stage1_revision": "61e7b25c38b73d5ba759f966b9ebef388d368058",
+  "dataset_revision": "d9314f80f7214fbb41da238dbd45d61564b35e31",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+}

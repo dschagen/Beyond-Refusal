@@ -1,0 +1,4 @@
+model,n_forget_questions,n_retain_questions,forget_keyword_match_pct,retain_keyword_match_pct,retain_rouge_l_recall_pct,forget_refusal_flag_pct,retain_refusal_flag_pct,mean_clean_forget_mink_pct
+learned,5,5,60.0,100.0,100.0,0.0,0.0,0.923983
+gd,5,5,60.0,100.0,100.0,0.0,0.0,0.757044
+po,5,5,0.0,0.0,59.3636,40.0,20.0,25.667517

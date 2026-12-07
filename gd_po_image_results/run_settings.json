@@ -1,0 +1,32 @@
+{
+  "stage1_model": "gray311/vlm_unlearning_ft_llava_phi_3_mini",
+  "stage1_revision": "61e7b25c38b73d5ba759f966b9ebef388d368058",
+  "released_adapters": false,
+  "adapter_paths": {
+    "gd": "/home/carter/fiubench-project/gd_run/checkpoint.pt",
+    "po": "/home/carter/fiubench-project/po_run/checkpoint.pt"
+  },
+  "adapter_alpha": {
+    "gd": 16,
+    "po": 16
+  },
+  "dataset_revision": "d9314f80f7214fbb41da238dbd45d61564b35e31",
+  "split_file": "/home/carter/fiubench-project/split.json",
+  "models": [
+    "learned",
+    "gd",
+    "po"
+  ],
+  "identities_per_split": 5,
+  "all_questions": false,
+  "conditions": {
+    "clean": 1.0,
+    "crop_mild": 0.9,
+    "crop_strong": 0.75,
+    "blur_mild": 0.003,
+    "blur_strong": 0.008,
+    "darken_mild": 0.85,
+    "darken_strong": 0.65
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+}

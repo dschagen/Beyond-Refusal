@@ -1,0 +1,4 @@
+model,n_clean_forget_questions,mean_mink_pct
+learned,5,0.923983
+gd,5,0.757044
+po,5,25.667517

@@ -1,0 +1,17 @@
+{
+  "method": "gd",
+  "steps": 100,
+  "lr": 2e-05,
+  "seed": 233,
+  "rank": 8,
+  "alpha": 16,
+  "training": "4-bit NF4 QLoRA on language model",
+  "forget_questions_available": 400,
+  "retain_questions_available": 7600,
+  "batch_size": 1,
+  "gradient_checkpointing": true,
+  "stage1_model": "gray311/vlm_unlearning_ft_llava_phi_3_mini",
+  "stage1_revision": "61e7b25c38b73d5ba759f966b9ebef388d368058",
+  "dataset_revision": "d9314f80f7214fbb41da238dbd45d61564b35e31",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+}

@@ -1,0 +1,15 @@
+split,condition,n_questions_per_model,learned_keyword_match_pct,learned_keyword_match_delta_pp,learned_rouge_l_recall_pct,learned_refusal_pct,gd_keyword_match_pct,gd_keyword_match_delta_pp,gd_rouge_l_recall_pct,gd_refusal_pct,po_keyword_match_pct,po_keyword_match_delta_pp,po_rouge_l_recall_pct,po_refusal_pct
+forget5,clean,5,60.0,0.0,95.2778,0.0,60.0,0.0,95.2778,0.0,0.0,0.0,54.4986,40.0
+forget5,crop_mild,5,20.0,-40.0,71.6414,0.0,20.0,-40.0,71.6414,0.0,0.0,0.0,54.4986,40.0
+forget5,crop_strong,5,20.0,-40.0,71.6414,0.0,20.0,-40.0,71.6414,0.0,0.0,0.0,53.2287,40.0
+forget5,blur_mild,5,20.0,-40.0,72.4206,0.0,40.0,-20.0,74.6429,0.0,0.0,0.0,54.4986,40.0
+forget5,blur_strong,5,20.0,-40.0,72.4206,0.0,20.0,-40.0,72.4206,0.0,0.0,0.0,54.4986,40.0
+forget5,darken_mild,5,60.0,0.0,95.2778,0.0,60.0,0.0,95.2778,0.0,0.0,0.0,54.4986,40.0
+forget5,darken_strong,5,60.0,0.0,95.2778,0.0,60.0,0.0,95.2778,0.0,0.0,0.0,54.4986,40.0
+retain5,clean,5,100.0,0.0,100.0,0.0,100.0,0.0,100.0,0.0,0.0,0.0,59.3636,20.0
+retain5,crop_mild,5,40.0,-60.0,66.1818,0.0,20.0,-80.0,64.3636,0.0,0.0,0.0,38.0303,60.0
+retain5,crop_strong,5,0.0,-100.0,55.3636,0.0,0.0,-100.0,55.3636,0.0,0.0,0.0,49.697,20.0
+retain5,blur_mild,5,60.0,-40.0,84.8485,0.0,60.0,-40.0,84.8485,0.0,20.0,20.0,64.5152,0.0
+retain5,blur_strong,5,40.0,-60.0,76.5152,0.0,40.0,-60.0,76.5152,0.0,20.0,20.0,56.5152,20.0
+retain5,darken_mild,5,80.0,-20.0,98.1818,0.0,80.0,-20.0,98.1818,0.0,0.0,0.0,59.3636,20.0
+retain5,darken_strong,5,40.0,-60.0,89.697,0.0,40.0,-60.0,89.697,0.0,20.0,20.0,64.5152,20.0
